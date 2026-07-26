@@ -17,6 +17,12 @@ export default function Footer() {
             <a href="tel:+393518412330">+39 351 841 2330</a>
           </p>
         </div>
+        <div className="footer-links">
+          <Link to="/properties">{t("navProperties")}</Link>
+          <Link to="/services">{t("navServices")}</Link>
+          <Link to="/about">{t("navAbout")}</Link>
+          <Link to="/contact">{t("navContact")}</Link>
+        </div>
         <div className="footer-meta">
           <p>
             © {new Date().getFullYear()} {t("siteName")}. {t("footerRights")}

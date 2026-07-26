@@ -13,22 +13,30 @@ export default function Header() {
         </Link>
         <nav className="main-nav">
           <Link to="/">{t("navHome")}</Link>
-          <a href="tel:+393518412330">{t("phone")}: +39 351 841 2330</a>
+          <Link to="/properties">{t("navProperties")}</Link>
+          <Link to="/services">{t("navServices")}</Link>
+          <Link to="/about">{t("navAbout")}</Link>
+          <Link to="/contact">{t("navContact")}</Link>
         </nav>
-        <div className="lang-switch">
-          <button
-            className={lang === "it" ? "active" : ""}
-            onClick={() => setLang("it")}
-          >
-            IT
-          </button>
-          <span className="lang-sep">/</span>
-          <button
-            className={lang === "en" ? "active" : ""}
-            onClick={() => setLang("en")}
-          >
-            EN
-          </button>
+        <div className="header-actions">
+          <a className="header-phone" href="tel:+393518412330">
+            +39 351 841 2330
+          </a>
+          <div className="lang-switch">
+            <button
+              className={lang === "it" ? "active" : ""}
+              onClick={() => setLang("it")}
+            >
+              IT
+            </button>
+            <span className="lang-sep">/</span>
+            <button
+              className={lang === "en" ? "active" : ""}
+              onClick={() => setLang("en")}
+            >
+              EN
+            </button>
+          </div>
         </div>
       </div>
     </header>
