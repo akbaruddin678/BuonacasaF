@@ -158,6 +158,41 @@ h3 {
   font-size: 16px;
 }
 
+/* ---------------- Cities we operate in ---------------- */
+.cities-section {
+  padding: 40px 20px 8px;
+  text-align: center;
+}
+
+.cities-title {
+  font-size: 22px;
+  margin-bottom: 6px;
+}
+
+.cities-subtitle {
+  margin: 0 0 20px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.cities-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.city-chip {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: var(--brand-light);
+  color: var(--brand-dark);
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid transparent;
+}
+
 /* ---------------- Listings ---------------- */
 .listings-section {
   padding: 36px 20px 60px;

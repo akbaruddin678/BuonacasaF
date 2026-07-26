@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { useLanguage } from "../i18n/LanguageContext";
+import { CITIES } from "../i18n/translations";
 import { api } from "../lib/api";
 import PropertyCard from "../components/PropertyCard";
 
@@ -29,6 +30,18 @@ export default function Home() {
         <div className="container">
           <h1>{t("siteName")}</h1>
           <p>{t("tagline")}</p>
+        </div>
+      </section>
+
+      <section className="container cities-section">
+        <h2 className="cities-title">{t("citiesTitle")}</h2>
+        <p className="cities-subtitle">{t("citiesSubtitle")}</p>
+        <div className="cities-list">
+          {CITIES.map((city) => (
+            <span key={city} className="city-chip">
+              {city}
+            </span>
+          ))}
         </div>
       </section>
 

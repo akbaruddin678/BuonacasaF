@@ -1,7 +1,9 @@
 export const TRANSLATIONS = {
   it: {
     siteName: "Buonacasa",
-    tagline: "Il tuo immobile ideale a Padova e dintorni",
+    tagline: "Il tuo immobile ideale, in tutta Italia",
+    citiesTitle: "Le città in cui operiamo",
+    citiesSubtitle: "Buonacasa è presente con i suoi annunci in tutta Italia",
     navHome: "Home",
     navContact: "Contatti",
     langSwitch: "EN",
@@ -78,7 +80,9 @@ export const TRANSLATIONS = {
   },
   en: {
     siteName: "Buonacasa",
-    tagline: "Your ideal property in Padova and surroundings",
+    tagline: "Your ideal property, all across Italy",
+    citiesTitle: "Cities we operate in",
+    citiesSubtitle: "Buonacasa is present with its listings across Italy",
     navHome: "Home",
     navContact: "Contact",
     langSwitch: "IT",
@@ -163,4 +167,16 @@ export const PROPERTY_TYPES = [
   "office_type",
   "commercial",
   "land",
+];
+
+export const CITIES = [
+  "Venezia",
+  "Bologna",
+  "Ferrara",
+  "Padova",
+  "Roma",
+  "Napoli",
+  "Caserta",
+  "Milano",
+  "Bari",
 ];
